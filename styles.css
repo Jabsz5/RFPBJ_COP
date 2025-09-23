@@ -196,7 +196,7 @@ body::before {
 }
 
 .knightro-right {
-    height: 300px;
+    height: 200px;
     width: auto;
 }
 
@@ -418,18 +418,45 @@ body::before {
     bottom: 0;
     right: 4rem;
     z-index: 100;
-    pointer-events: none;
+    pointer-events: auto;
 }
 
 .knightro-bottom img {
-    height: 600px;
+    height: 800px;
     transition: all 0.3s ease;
 }
 
 .knightro-main {
-    height: 200px !important;
+    height: 300px !important;
     width: auto;
     opacity: 0.7;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.knightro-main:hover {
+    opacity: 1;
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.6));
+}
+
+/* Contact page Knightro - smaller and not clickable */
+.knightro-bottom.contact-knightro {
+    pointer-events: none !important;
+}
+
+.knightro-bottom.contact-knightro .knightro-main {
+    height: 200px !important;
+    cursor: default !important;
+    opacity: 0.7 !important;
+    transition: none !important;
+}
+
+.knightro-bottom.contact-knightro .knightro-main:hover {
+    opacity: 0.7 !important;
+    transform: none !important;
+    filter: none !important;
+    scale: 1 !important;
 }
 
 @keyframes knightroMainGlow {
@@ -946,7 +973,7 @@ body::before {
     }
 
     .knightro-right {
-        height: 200px;
+        height: 250px;
     }
 
     .contact-header {
@@ -992,6 +1019,6 @@ body::before {
     }
 
     .knightro-right {
-        height: 150px;
+        height: 200px;
     }
 }
